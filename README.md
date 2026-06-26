@@ -123,7 +123,7 @@ This project is licensed under the **MIT License**
 ## 👨‍💻 Authors  
 
 <div align="center">
-  <b>Sridip Basu</b> | <i>M.Sc. AI/ML</i><br>
+  
   <b><a href="https://Rashmi Singh">Rashmi Singh</a></b> | <i>mca</i><br>
 
 </div>
