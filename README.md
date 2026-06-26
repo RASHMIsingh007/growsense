@@ -124,8 +124,8 @@ This project is licensed under the **MIT License**
 
 <div align="center">
   <b>Sridip Basu</b> | <i>M.Sc. AI/ML</i><br>
-  <b><a href="https://biplovsingh.dev">Biplov Singh</a></b> | <i>M.Sc. Data Science</i><br>
-  <b>Shubham Arya</b> | <i>M.Sc. Data Science</i><br>
+  <b><a href="https://Rashmi Singh">Rashmi Singh</a></b> | <i>mca</i><br>
+
 </div>
 
 ---
