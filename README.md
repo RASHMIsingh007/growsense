@@ -68,7 +68,7 @@ GrowSense/
 
 ### 1️⃣ Clone the Repository  
 ```bash
-git clone [https://github.com/sridipbasu/growsense.git](https://github.com/sridipbasu/growsense.git)
+git clone [https://github.com/rashmisingh/growsense.git](https://github.com/rashmisingh/growsense.git)
 cd growsense
 ```
 
